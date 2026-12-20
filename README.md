@@ -73,6 +73,6 @@ Python, C#, C++, TypeScript, Angular, React, FastAPI, Docker, Kubernetes, Grafan
 > 💭 *Engineering tip: identifying the right starting point matters more than understanding every decision behind it.*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="signature-dark.png">
+  <source media="(prefers-color-scheme: dark)" srcset="signature.png">
   <img src="signature.png" alt="Signature" width="420">
 </picture>
